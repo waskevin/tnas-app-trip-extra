@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/itskovacs/trip:1.50.1
+    ports:
+      - "8000"
+    volumes:
+      - ./storage:/app/storage
+    restart: unless-stopped
