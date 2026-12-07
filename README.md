@@ -9,3 +9,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - Post-hardening ARM evidence: `publish/extra100-security-regression-arm64-20261207.json` (HTTP 200 after startup wait)
 - Post-hardening x86_64 regression is pending because the test host currently has no Docker-compatible runtime.
 - Submission status: offline_only_not_submitted
+- App IDs: `trip-extra-tnas`, `trip-extra-tnas-arm64`
+- Package version: `1.0.2`
